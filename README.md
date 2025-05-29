@@ -1,4 +1,4 @@
-I don't know much English, so I used AI for the following text:
+***During a grammar class last year, I noticed that many students—including myself—were making subtle mistakes when writing in English. As a solution, I developed a Chrome extension that identifies errors in real time and suggests style, tone, and grammar improvements using the OpenAI API. The project allowed me to combine my interests in NLP, accessibility, and user experience.***
 
 # Grammar Checker
 
