@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polished</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <div class="app-header">
+            <div class="app-title">
+                <div class="title-icon">P</div>
+                Polished
+            </div>
+            <div class="connection-status">
+                <div class="status-dot"></div>
+                <span>Conectado</span>
+            </div>
+        </div>
+
+        <!-- Login Section -->
+        <div class="login-section">
+            <div id="loginSection">
+                <button id="loginButton" class="btn btn-primary">
+                    <span>🔐</span>
+                    Conectar con Google
+                </button>
+            </div>
+            <div id="userInfo" class="user-info hidden">
+                <span id="userEmail">usuario@gmail.com</span>
+                <button id="logoutButton" class="btn btn-secondary logout-btn">
+                    Cerrar sesión
+                </button>
+            </div>
+        </div>
+
+        <!-- Content -->
+        <div class="app-content">
+            <!-- Input Section -->
+            <div class="input-section">
+                <textarea 
+                    id="inputText" 
+                    class="input-textarea" 
+                    placeholder="Escriba o pegue su texto aquí para revisar la gramática y ortografía..."
+                    maxlength="10000"
+                ></textarea>
+            </div>
+
+            <!-- Controls -->
+            <div class="controls-section">
+                <button id="checkButton" class="btn btn-primary flex-1">
+                    <span>✓</span>
+                    Revisar Gramática
+                </button>
+                <button id="clearButton" class="btn btn-secondary">
+                    <span>🗑</span>
+                    Limpiar
+                </button>
+                <button id="copyButton" class="btn btn-success hidden">
+                    <span>📋</span>
+                    Copiar Texto
+                </button>
+            </div>
+
+            <!-- Results Section -->
+            <div class="results-section">
+                <div class="results-header">
+                    <div class="results-title">Texto Corregido</div>
+                    <div id="resultsStats" class="results-stats"></div>
+                </div>
+                
+                <div class="results-content">
+                    <div id="resultsContainer">
+                        <div class="state-empty">
+                            <div class="empty-icon">📝</div>
+                            <div>Ingrese texto para comenzar la revisión</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+{
+  "default_locale": "en",
+  "manifest_version": 3,
+  "name": "__MSG_appName__",
+  "version": "2.0.0",
+  "description": "__MSG_appDescription__",
+
+  "permissions": [
+    "identity",
+    "storage",
+    "activeTab",
+    "scripting",
+    "clipboardWrite"
+  ],
+  
+  "oauth2": {
+    "client_id": "346130324245-ago1p2ja8tsatq335l0r3to321suk4te.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/documents",
+      "https://www.googleapis.com/auth/drive.file",
+      "https://www.googleapis.com/auth/userinfo.email"
+    ]
+  },
+  
+  "host_permissions": [
+    "https://docs.google.com/*",
+    "https://grammar-checker-backend-66o65tvjvq-uc.a.run.app/*",
+    "https://www.googleapis.com/*"
+  ],
+  
+  "background": {
+    "service_worker": "background.js"
+  },
+  
+  "content_scripts": [
+    {
+      "matches": ["https://docs.google.com/document/*"],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Grammar Checker Pro - Corrector Inteligente"
+  },
+  
+  "icons": {
+    "16": "images/icon16.png",
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  }
+}
