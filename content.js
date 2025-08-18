@@ -10,7 +10,7 @@
     const initialize = () => {
         log('Content script loaded and initialized.');
 
-        // Aquí puedes añadir la lógica principal de tu script de contenido
+        // Aquí puedes añadir la lógica principal de mi script de contenido
         // Por ejemplo, podrías agregar un listener para mensajes del script de fondo:
         chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
             if (request.action === 'checkGrammar') {
